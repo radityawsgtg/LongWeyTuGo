@@ -1,0 +1,10 @@
+.DS_Store
+.obsidian/
+*.class
+*.out
+*.exe
+.env
+
+# Buku dan slide berhak cipta
+*.pdf
+*.epub
