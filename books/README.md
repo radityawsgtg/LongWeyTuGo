@@ -5,3 +5,4 @@ Satu file untuk satu buku. Isinya progres baca dan link ke catatan per bab. Kons
 | Buku | Penulis | Status |
 | --- | --- | --- |
 | [Clean Code](clean-code.md) | Robert C. Martin | Selesai dicatat |
+| [INSPIRED](inspired.md) | Marty Cagan | Selesai dicatat |
